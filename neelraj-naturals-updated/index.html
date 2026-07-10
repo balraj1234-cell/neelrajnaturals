@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neelraj Naturals | Premium Black & Gold Skincare</title>
+    <meta name="description" content="Experience the gold standard of organic skincare with Neelraj Naturals. Discover our signature Glow Spray Face Mist and Tan Removal Pack for a premium, glowing complexion.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Neelraj Naturals | Premium Black & Gold Skincare">
+    <meta property="og:description" content="Experience the gold standard of organic skincare with Neelraj Naturals. Discover our signature Glow Spray Face Mist and Tan Removal Pack.">
+    <meta property="og:image" content="assets/glow_spray_mist.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="brand-logo" id="nav-logo">
+                <span class="logo-main">NEELRAJ</span>
+                <span class="logo-sub">NATURALS</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#collection" class="nav-link">The Collection</a>
+                <a href="#philosophy" class="nav-link">Our Philosophy</a>
+                <a href="#quiz" class="nav-link">Skin Ritual Quiz</a>
+                <a href="#reviews" class="nav-link">Testimonials</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="cart-btn" id="cart-toggle-btn" aria-label="Open Shopping Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cart-badge-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav-panel">
+        <button class="mobile-nav-close" id="mobile-nav-close-btn"><i class="fa-solid fa-xmark"></i></button>
+        <a href="#collection" class="mobile-nav-link">The Collection</a>
+        <a href="#philosophy" class="mobile-nav-link">Our Philosophy</a>
+        <a href="#quiz" class="mobile-nav-link">Skin Ritual Quiz</a>
+        <a href="#reviews" class="mobile-nav-link">Testimonials</a>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section (Slider) -->
+        <section class="hero-slider">
+
+            <div class="slide active">
+                <div class="content">
+                    <h4>YOUR DAILY GLOW PARTNER</h4>
+                    <h1>GLOW SPRAY FACE MIST COMBO</h1>
+                    <p>Luxury hydration & natural radiance in one premium ritual.</p>
+                    <span class="offer">30% OFF LIMITED SALE</span>
+                    <button onclick="document.querySelector('#product-combo').scrollIntoView({ behavior: 'smooth' })">SHOP NOW</button>
+                </div>
+
+                <div class="model">
+                    <img src="girl1.png" alt="Glow Spray Face Mist Combo">
+                </div>
+            </div>
+
+
+            <div class="slide">
+
+                <div class="content">
+                    <h4>YOUR DAILY GLOW PARTNER</h4>
+                    <h1>TAN REMOVAL COMBO</h1>
+                    <p>Reveal brighter, smoother and naturally glowing skin.</p>
+                    <span class="offer">BUY 1 GET 1 OFFER</span>
+                    <button onclick="document.querySelector('#product-tan-combo').scrollIntoView({ behavior: 'smooth' })">SHOP NOW</button>
+                </div>
+
+                <div class="model tan-banner-model">
+                    <img src="girl2_banner.jpg" alt="Tan Removal Before & After Comparison" class="tan-banner-img">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Brand Philosophy Section -->
+        <section class="philosophy-section" id="philosophy">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tagline">OUR PROMISE</span>
+                    <h2 class="section-title">The Neelraj Philosophy</h2>
+                    <div class="gold-divider"></div>
+                </div>
+                <div class="philosophy-grid">
+                    <div class="philosophy-card">
+                        <div class="icon-wrapper">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h3>100% Pure & Organic</h3>
+                        <p>We source only the finest botanical extracts, therapeutic grade oils, and pure minerals. Zero parabens, zero toxins.</p>
+                    </div>
+                    <div class="philosophy-card">
+                        <div class="icon-wrapper">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <h3>Premium Craftsmanship</h3>
+                        <p>Formulated in micro-batches to guarantee absolute freshness, potency, and premium luxury in every single drop.</p>
+                    </div>
+                    <div class="philosophy-card">
+                        <div class="icon-wrapper">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                        </div>
+                        <h3>Cruelty-Free & Ethical</h3>
+                        <p>Our commitment strictly lies in sustainable harvesting, fair trade sourcing, and absolutely no animal testing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Showcase (The Collection) -->
+        <section class="collection-section" id="collection">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tagline">CURATED ESSENTIALS</span>
+                    <h2 class="section-title">The Signature Collection</h2>
+                    <div class="gold-divider"></div>
+                </div>
+
+                <!-- Tan Removal Combo Promo Card -->
+                <div class="tan-combo-promo-card glass-card">
+                    <div class="promo-badge-tag"><i class="fa-solid fa-hourglass-half"></i> Limited Offer</div>
+                    <div class="promo-card-grid">
+                        <div class="promo-image-wrapper">
+                            <img src="assets/tan_combo_pack.png" alt="Tan Removal Combo Pack">
+                        </div>
+                        <div class="promo-info-wrapper">
+                            <h3 class="promo-combo-name">Tan Removal Combo Pack</h3>
+                            <p class="promo-combo-desc">100g Full Size Jar + 30g Travel Size Jar. Exfoliate, detoxify, and restore your natural radiance.</p>
+                            <div class="promo-price-tag">Special Price: <span class="gold-text">₹399</span></div>
+                            <a href="#product-tan-combo" class="btn btn-primary btn-gold-shimmer shop-combo-btn">SHOP COMBO</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 1: Glow Spray Face Mist -->
+                <div class="product-showcase-row" id="product-mist">
+                    <div class="product-media-column">
+                        <div class="product-image-container">
+                            <img src="assets/glow_spray_mist.png" alt="Neelraj Naturals Glow Spray Face Mist" class="product-main-img">
+                            <span class="product-badge">BEST SELLER</span>
+                        </div>
+                    </div>
+                    <div class="product-info-column">
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">4.8 (142 reviews)</span>
+                        </div>
+                        <h3 class="product-title">Glow Spray Face Mist</h3>
+                        <p class="product-tagline">Hydration, Glow & Rejuvenation On-The-Go</p>
+                        
+                        <div class="product-price-wrapper">
+                            <span class="current-price" id="mist-price">₹249</span>
+                            <span class="original-price">₹499</span>
+                            <span class="discount-badge">50% OFF</span>
+                        </div>
+
+                        <!-- Product Options -->
+                        <div class="product-options">
+                            <span class="option-label">Volume:</span>
+                            <div class="option-selector-group">
+                                <button class="option-btn active" data-product="mist" data-price="249" data-size="100ml">100ml</button>
+                                <button class="option-btn" data-product="mist" data-price="449" data-size="200ml (Premium)">200ml (Premium)</button>
+                            </div>
+                        </div>
+
+                        <div class="product-action-row">
+                            <button class="btn btn-primary add-to-cart-btn btn-gold-shimmer" data-id="glow-mist-100" data-name="Glow Spray Face Mist" data-base-name="Glow Spray Face Mist" data-price="249" data-size="100ml" data-img="assets/glow_spray_mist.png">
+                                <i class="fa-solid fa-bag-shopping"></i> ADD TO CART
+                            </button>
+                        </div>
+
+                        <!-- Product Tabs Details -->
+                        <div class="product-details-tabs">
+                            <div class="tab-headers">
+                                <button class="tab-link active" data-tab="mist-benefits">Benefits</button>
+                                <button class="tab-link" data-tab="mist-ingredients">Ingredients</button>
+                                <button class="tab-link" data-tab="mist-usage">How To Use</button>
+                            </div>
+                            <div class="tab-contents">
+                                <div class="tab-pane active" id="mist-benefits">
+                                    <ul class="luxury-list">
+                                        <li><i class="fa-solid fa-circle-check"></i> Instantly hydrates, leaving skin plump and refreshed</li>
+                                        <li><i class="fa-solid fa-circle-check"></i> Provides an ethereal dewy, glass-skin finish</li>
+                                        <li><i class="fa-solid fa-circle-check"></i> Soothes skin irritation and helps balance pH levels</li>
+                                        <li><i class="fa-solid fa-circle-check"></i> Revitalizes makeup and locks in moisture</li>
+                                    </ul>
+                                </div>
+                                <div class="tab-pane" id="mist-ingredients">
+                                    <div class="ingredients-showcase">
+                                        <div class="ingredient-tag">Natural Aloe Vera</div>
+                                        <div class="ingredient-tag">Rose Water</div>
+                                        <div class="ingredient-tag">Distilled Pure Water</div>
+                                        <div class="ingredient-tag">Glycerin</div>
+                                        <div class="ingredient-tag">Vanilla Fragrance</div>
+                                        <div class="ingredient-tag">Phenoxyethanol</div>
+                                    </div>
+                                    <p class="tab-text-info mt-15"><i class="fa-solid fa-info-circle"></i> Clean formulation: Free from artificial dyes, silicones, and sulfates.</p>
+                                </div>
+                                <div class="tab-pane" id="mist-usage">
+                                    <ol class="luxury-steps">
+                                        <li><span>1</span> Shake the bottle gently before use.</li>
+                                        <li><span>2</span> Hold the spray 6–8 inches away from your face.</li>
+                                        <li><span>3</span> Close your eyes and spray evenly 2–3 times.</li>
+                                        <li><span>4</span> Let the mist absorb naturally or gently pat into skin.</li>
+                                        <li><span>5</span> Use on clean skin before moisturizer/makeup for extra hydration.</li>
+                                        <li><span>6</span> Spray over makeup anytime during the day for a dewy look.</li>
+                                    </ol>
+                                    <div class="pro-tip-box">
+                                        <strong><i class="fa-solid fa-lightbulb"></i> PRO TIP:</strong> Keep the bottle in the refrigerator for an extra cooling and refreshing effect during hot summer days.
+                                    </div>
+                                    <div class="best-time-tags mt-15">
+                                        <strong>Best Time to Use:</strong>
+                                        <span class="badge-time">Morning Routine</span>
+                                        <span class="badge-time">Pre-Makeup</span>
+                                        <span class="badge-time">Post-Makeup</span>
+                                        <span class="badge-time">Mid-day Refresh</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: Tan Removal Pack -->
+                <div class="product-showcase-row reverse" id="product-tan">
+                    <div class="product-media-column">
+                        <div class="product-image-container">
+                            <img src="assets/tan_removal_pack.png" alt="Tan Removal by Neelraj Naturals" class="product-main-img">
+                            <span class="product-badge">HERO PRODUCT</span>
+                        </div>
+                    </div>
+                    <div class="product-info-column">
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">4.9 (189 reviews)</span>
+                        </div>
+                        <h3 class="product-title">Tan Removal Pack</h3>
+                        <p class="product-tagline">Detoxify, Exfoliate & Brighten Naturally</p>
+                        
+                        <div class="product-price-wrapper">
+                            <span class="current-price" id="tan-price">₹299</span>
+                            <span class="original-price">₹599</span>
+                            <span class="discount-badge">50% OFF</span>
+                        </div>
+
+                        <!-- Product Options -->
+                        <div class="product-options">
+                            <span class="option-label">Weight:</span>
+                            <div class="option-selector-group">
+                                <button class="option-btn active" data-product="tan" data-price="299" data-size="100g">100g</button>
+                                <button class="option-btn" data-product="tan" data-price="499" data-size="200g (Premium)">200g (Premium)</button>
+                            </div>
+                        </div>
+
+                        <div class="product-action-row">
+                            <button class="btn btn-primary add-to-cart-btn btn-gold-shimmer" data-id="tan-pack-100" data-name="Tan Removal Pack" data-base-name="Tan Removal Pack" data-price="299" data-size="100g" data-img="assets/tan_removal_pack.png">
+                                <i class="fa-solid fa-bag-shopping"></i> ADD TO CART
+                            </button>
+                        </div>
+
+                        <!-- Product Tabs Details -->
+                        <div class="product-details-tabs">
+                            <div class="tab-headers">
+                                <button class="tab-link active" data-tab="tan-benefits">Benefits</button>
+                                <button class="tab-link" data-tab="tan-ingredients">Ingredients</button>
+                                <button class="tab-link" data-tab="tan-usage">How To Use</button>
+                            </div>
+                            <div class="tab-contents">
+                                <div class="tab-pane active" id="tan-benefits">
+                                    <ul class="luxury-list">
+                                        <li><i class="fa-solid fa-circle-check"></i> Actively reduces sun tan and reverses UV damage</li>
+                                        <li><i class="fa-solid fa-circle-check"></i> Gently exfoliates dead skin cells, revealing fresh layers</li>
+                                        <li><i class="fa-solid fa-circle-check"></i> Brightens skin tone and targets hyperpigmentation</li>
+                                        <li><i class="fa-solid fa-circle-check"></i> Deeply purifies pores and provides a healthy, natural glow</li>
+                                    </ul>
+                                </div>
+                                <div class="tab-pane" id="tan-ingredients">
+                                    <div class="ingredients-showcase">
+                                        <div class="ingredient-item">
+                                            <i class="fa-solid fa-mortar-pestle gold-icon"></i>
+                                            <div>
+                                                <h4>Roasted Haldi (Turmeric)</h4>
+                                                <p>Renowned for its powerful anti-inflammatory, antiseptic, and skin-brightening properties.</p>
+                                            </div>
+                                        </div>
+                                        <div class="ingredient-item">
+                                            <i class="fa-solid fa-mug-hot gold-icon"></i>
+                                            <div>
+                                                <h4>Coffee Powder</h4>
+                                                <p>Rich in antioxidants; gently exfoliates dead skin and boosts blood circulation for radiance.</p>
+                                            </div>
+                                        </div>
+                                        <div class="ingredient-item">
+                                            <i class="fa-solid fa-seedling gold-icon"></i>
+                                            <div>
+                                                <h4>Gram Flour (Besan)</h4>
+                                                <p>A time-tested natural cleanser that absorbs excess oil, removes dirt, and lightens skin tone.</p>
+                                            </div>
+                                        </div>
+                                        <div class="ingredient-item">
+                                            <i class="fa-solid fa-glass-water gold-icon"></i>
+                                            <div>
+                                                <h4>Milk Extracts</h4>
+                                                <p>Contains natural lactic acid that gently breaks down dead skin cells and hydrates deeply.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tab-pane" id="tan-usage">
+                                    <ol class="luxury-steps">
+                                        <li><span>1</span> Take 1–2 spoons of Tan Removal Powder in a small bowl.</li>
+                                        <li><span>2</span> Add raw milk and mix well to create a smooth, rich paste.</li>
+                                        <li><span>3</span> Apply evenly over a clean face and neck, avoiding the eyes.</li>
+                                        <li><span>4</span> Leave the paste on for 10–15 minutes until it becomes semi-dry.</li>
+                                        <li><span>5</span> Wet hands and gently scrub in circular motions while rinsing with normal water.</li>
+                                        <li><span>6</span> Use 2–3 times a week to experience optimal brightening results.</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: Glow Spray Combo Pack -->
+                <div class="product-showcase-row combo-spotlight-card" id="product-combo">
+                    <div class="product-media-column">
+                        <div class="product-image-container">
+                            <img src="assets/glow_combo_pack.png" alt="Neelraj Naturals Glow Spray Combo Pack" class="product-main-img">
+                            <span class="product-badge combo-badge"><i class="fa-solid fa-fire"></i> Best Seller Combo</span>
+                        </div>
+                    </div>
+                    <div class="product-info-column">
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">4.9 (84 reviews)</span>
+                        </div>
+                        <h3 class="product-title">Glow Spray Combo Pack</h3>
+                        <p class="product-tagline">Save Big Today | Limited Time Offer</p>
+                        
+                        <div class="product-price-wrapper">
+                            <span class="current-price" id="combo-price">₹349</span>
+                            <span class="original-price">₹478</span>
+                            <span class="discount-badge">Save ₹129</span>
+                        </div>
+
+                        <div class="combo-inclusions-box">
+                            <strong>Included in Combo:</strong>
+                            <ul class="luxury-list">
+                                <li><i class="fa-solid fa-check gold-icon"></i> 100ml Glow Spray Face Mist</li>
+                                <li><i class="fa-solid fa-check gold-icon"></i> 50ml Travel Size Bottle</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-action-row mt-20">
+                            <button class="btn btn-primary add-to-cart-btn btn-gold-shimmer" data-id="glow-combo" data-name="Glow Spray Combo Pack" data-base-name="Glow Spray Combo Pack" data-price="349" data-size="Combo Set" data-img="assets/glow_combo_pack.png">
+                                <i class="fa-solid fa-bag-shopping"></i> ADD COMBO TO CART
+                            </button>
+                        </div>
+
+                        <!-- Product Tabs Details -->
+                        <div class="product-details-tabs">
+                            <div class="tab-headers">
+                                <button class="tab-link active" data-tab="combo-benefits">Benefits</button>
+                                <button class="tab-link" data-tab="combo-ingredients">Ingredients</button>
+                                <button class="tab-link" data-tab="combo-usage">How To Use</button>
+                            </div>
+                            <div class="tab-contents">
+                                <div class="tab-pane active" id="combo-benefits">
+                                    <ul class="luxury-list">
+                                        <li><i class="fa-solid fa-circle-check"></i> <span class="list-text"><strong>Double the Hydration:</strong> Keep 100ml at home and carry 50ml in your bag.</span></li>
+                                        <li><i class="fa-solid fa-circle-check"></i> <span class="list-text"><strong>Ultimate Value Offer:</strong> Save ₹129 compared to purchasing individually.</span></li>
+                                        <li><i class="fa-solid fa-circle-check"></i> <span class="list-text"><strong>Complete Skincare On-the-go:</strong> Refresh anytime, anywhere.</span></li>
+                                        <li><i class="fa-solid fa-circle-check"></i> <span class="list-text"><strong>Premium Gifting:</strong> An exquisite, luxury skincare gift set.</span></li>
+                                    </ul>
+                                </div>
+                                <div class="tab-pane" id="combo-ingredients">
+                                    <p class="tab-text-info">Both bottles contain our signature 100% natural formula:</p>
+                                    <div class="ingredients-showcase mt-10">
+                                        <div class="ingredient-tag">Natural Aloe Vera</div>
+                                        <div class="ingredient-tag">Rose Water</div>
+                                        <div class="ingredient-tag">Distilled Pure Water</div>
+                                        <div class="ingredient-tag">Glycerin</div>
+                                        <div class="ingredient-tag">Vanilla Fragrance</div>
+                                    </div>
+                                </div>
+                                <div class="tab-pane" id="combo-usage">
+                                    <ol class="luxury-steps">
+                                        <li><span>1</span> Use the <strong>100ml bottle</strong> at home during your morning & evening skincare routine.</li>
+                                        <li><span>2</span> Pack the <strong>50ml travel bottle</strong> in your purse, gym bag, or luggage.</li>
+                                        <li><span>3</span> Shake gently and spray 2-3 times from 6 inches away.</li>
+                                        <li><span>4</span> Use throughout the day to rehydrate, refresh makeup, or cool your skin.</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4: Tan Removal Combo Pack -->
+                <div class="product-showcase-row reverse combo-spotlight-card" id="product-tan-combo">
+                    <div class="product-media-column">
+                        <div class="product-image-container">
+                            <img src="assets/tan_combo_pack.png" alt="Tan Removal Combo Pack" class="product-main-img">
+                            <span class="product-badge combo-badge"><i class="fa-solid fa-fire"></i> Limited Offer</span>
+                        </div>
+                    </div>
+                    <div class="product-info-column">
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">4.9 (92 reviews)</span>
+                        </div>
+                        <h3 class="product-title">Tan Removal Combo Pack</h3>
+                        <p class="product-tagline">Detoxify & Brighten | Double Pack Special</p>
+                        
+                        <div class="product-price-wrapper">
+                            <span class="current-price" id="tan-combo-price">₹399</span>
+                            <span class="original-price">₹499</span>
+                            <span class="discount-badge">Save ₹100</span>
+                        </div>
+
+                        <div class="combo-inclusions-box">
+                            <strong>Included in Combo:</strong>
+                            <ul class="luxury-list">
+                                <li><i class="fa-solid fa-check gold-icon"></i> 100g Tan Removal Powder</li>
+                                <li><i class="fa-solid fa-check gold-icon"></i> 30g Travel Size Jar</li>
+                            </ul>
+                        </div>
+
+                        <div class="product-action-row mt-20">
+                            <button class="btn btn-primary add-to-cart-btn btn-gold-shimmer" data-id="tan-combo" data-name="Tan Removal Combo Pack" data-base-name="Tan Removal Combo Pack" data-price="399" data-size="Combo Set" data-img="assets/tan_combo_pack.png">
+                                <i class="fa-solid fa-bag-shopping"></i> ADD COMBO TO CART
+                            </button>
+                        </div>
+
+                        <!-- Product Tabs Details -->
+                        <div class="product-details-tabs">
+                            <div class="tab-headers">
+                                <button class="tab-link active" data-tab="tan-combo-benefits">Benefits</button>
+                                <button class="tab-link" data-tab="tan-combo-ingredients">Ingredients</button>
+                                <button class="tab-link" data-tab="tan-combo-usage">How To Use</button>
+                            </div>
+                            <div class="tab-contents">
+                                <div class="tab-pane active" id="tan-combo-benefits">
+                                    <ul class="luxury-list">
+                                        <li><i class="fa-solid fa-circle-check"></i> <span class="list-text"><strong>Exquisite Value:</strong> 100g full jar and a 30g travel jar to maintain your routine anywhere.</span></li>
+                                        <li><i class="fa-solid fa-circle-check"></i> <span class="list-text"><strong>Deep Tan Exfoliation:</strong> Reverses sun exposure, removes dead cells, and clarifies skin.</span></li>
+                                        <li><i class="fa-solid fa-circle-check"></i> <span class="list-text"><strong>Natural Radiance Booster:</strong> Deeply purifies pores to reveal natural, glowing skin.</span></li>
+                                    </ul>
+                                </div>
+                                <div class="tab-pane" id="tan-combo-ingredients">
+                                    <p class="tab-text-info">Handcrafted with pure raw botanicals:</p>
+                                    <div class="ingredients-showcase mt-10">
+                                        <div class="ingredient-tag">Roasted Haldi</div>
+                                        <div class="ingredient-tag">Coffee Powder</div>
+                                        <div class="ingredient-tag">Gram Flour</div>
+                                        <div class="ingredient-tag">Milk Extracts</div>
+                                    </div>
+                                </div>
+                                <div class="tab-pane" id="tan-combo-usage">
+                                    <ol class="luxury-steps">
+                                        <li><span>1</span> Take 1-2 spoons of Tan Removal powder in a bowl.</li>
+                                        <li><span>2</span> Add raw milk and stir into a smooth, rich paste.</li>
+                                        <li><span>3</span> Apply evenly on face and neck. Leave for 10-15 minutes until semi-dry.</li>
+                                        <li><span>4</span> Scrub gently in circular motions while washing off with normal water.</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skincare Quiz Section -->
+        <section class="quiz-section" id="quiz">
+            <div class="container">
+                <div class="quiz-card-wrapper glass-card">
+                    <div class="quiz-intro text-center" id="quiz-intro-step">
+                        <span class="section-tagline">PERSONALIZED CARE</span>
+                        <h2 class="section-title">Find Your Ideal Skincare Ritual</h2>
+                        <p class="quiz-desc">Take our 1-minute diagnostic quiz and discover the perfect Neelraj Naturals product designed specifically for your skin's unique needs.</p>
+                        <button class="btn btn-primary btn-gold-shimmer mt-20" id="start-quiz-btn">START THE QUIZ</button>
+                    </div>
+
+                    <!-- Quiz Question Container (Hidden by default) -->
+                    <div class="quiz-question-container hidden" id="quiz-question-step">
+                        <div class="quiz-progress-bar">
+                            <div class="progress-fill" id="quiz-progress-fill"></div>
+                        </div>
+                        <h3 class="question-title text-center" id="quiz-question-title">What is your primary skin concern?</h3>
+                        <div class="quiz-options-grid" id="quiz-options-container">
+                            <!-- Dynamic Options go here -->
+                        </div>
+                    </div>
+
+                    <!-- Quiz Result Container (Hidden by default) -->
+                    <div class="quiz-result-container hidden text-center" id="quiz-result-step">
+                        <span class="section-tagline">YOUR RECOMMENDATION</span>
+                        <h3 class="result-title">We recommend: <span class="gold-text" id="recommended-product-name">Glow Spray Face Mist</span></h3>
+                        
+                        <div class="recommended-product-card">
+                            <img src="assets/glow_spray_mist.png" alt="Recommended Product" class="recommended-product-img" id="recommended-product-img">
+                            <p class="recommended-product-desc" id="recommended-product-desc">Your skin concerns align perfectly with our premium hydrating mist, engineered for daily luminosity and instant refresh.</p>
+                            <div class="recommended-action">
+                                <button class="btn btn-primary btn-gold-shimmer" id="quiz-add-to-cart-btn">ADD RECOMMENDED TO CART</button>
+                                <button class="btn btn-link mt-10" id="restart-quiz-btn">Retake Quiz</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Testimonials / Reviews Section -->
+        <section class="reviews-section" id="reviews">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tagline">REAL RESULTS</span>
+                    <h2 class="section-title">Loved by Connoisseurs</h2>
+                    <div class="gold-divider"></div>
+                </div>
+
+                <div class="reviews-layout">
+                    <!-- Write a Review Column -->
+                    <div class="write-review-column glass-card">
+                        <h3>Share Your Experience</h3>
+                        <p class="sub-heading">We value the opinion of our esteemed clients. Let us know your thoughts.</p>
+                        <form id="add-review-form" class="luxury-form">
+                            <div class="form-group">
+                                <label for="reviewer-name">Your Name</label>
+                                <input type="text" id="reviewer-name" placeholder="E.g., Ananya Sharma" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Your Rating</label>
+                                <div class="star-rating-input">
+                                    <input type="radio" id="star5" name="rating" value="5" checked><label for="star5" title="5 stars"><i class="fa-solid fa-star"></i></label>
+                                    <input type="radio" id="star4" name="rating" value="4"><label for="star4" title="4 stars"><i class="fa-solid fa-star"></i></label>
+                                    <input type="radio" id="star3" name="rating" value="3"><label for="star3" title="3 stars"><i class="fa-solid fa-star"></i></label>
+                                    <input type="radio" id="star2" name="rating" value="2"><label for="star2" title="2 stars"><i class="fa-solid fa-star"></i></label>
+                                    <input type="radio" id="star1" name="rating" value="1"><label for="star1" title="1 star"><i class="fa-solid fa-star"></i></label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="review-title">Review Title</label>
+                                <input type="text" id="review-title" placeholder="E.g., Absolute Game Changer!" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="review-text">Your Review</label>
+                                <textarea id="review-text" rows="4" placeholder="How has Neelraj Naturals transformed your skincare routine?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-gold-shimmer w-100">SUBMIT REVIEW</button>
+                        </form>
+                    </div>
+
+                    <!-- Reviews List Column -->
+                    <div class="reviews-list-column">
+                        <div class="reviews-filter-bar">
+                            <span>Showing verified buyer reviews</span>
+                            <div class="rating-summary">
+                                <span class="average-rating">4.9</span>
+                                <div class="gold-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review Cards Container -->
+                        <div class="reviews-grid" id="reviews-container">
+                            <!-- Pre-loaded Reviews -->
+                            <div class="review-card glass-card">
+                                <div class="review-header">
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Riya Sen</span>
+                                        <span class="buyer-badge"><i class="fa-solid fa-circle-check"></i> Verified Buyer</span>
+                                    </div>
+                                    <div class="review-rating">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                                <h4 class="review-title">Incredible Hydration & Dewy Finish</h4>
+                                <p class="review-body">The Glow Spray Face Mist is my absolute favorite. I use it both before and after makeup. The vanilla fragrance is so calming, and my skin stays hydrated throughout the day. Keeping it in the fridge is indeed a game changer!</p>
+                                <span class="review-date">May 15, 2026</span>
+                            </div>
+
+                            <div class="review-card glass-card">
+                                <div class="review-header">
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Vikram Malhotra</span>
+                                        <span class="buyer-badge"><i class="fa-solid fa-circle-check"></i> Verified Buyer</span>
+                                    </div>
+                                    <div class="review-rating">
+                                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                                <h4 class="review-title">Unbelievable Tan Removal Results</h4>
+                                <p class="review-body">I was skeptical about the Tan Removal Pack, but combining the powder with raw milk and scrubbing gently did wonders. My stubborn tan from beach holidays faded in just 3 applications. My skin looks visibly brighter and cleaner!</p>
+                                <span class="review-date">May 10, 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Side Shopping Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer-panel">
+        <div class="cart-header">
+            <h3>Your Selection</h3>
+            <button class="cart-close-btn" id="cart-close-btn" aria-label="Close Cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <!-- Cart Items List (Scrollable) -->
+        <div class="cart-items-container" id="cart-items-list">
+            <!-- Dynamic Cart Items go here -->
+            <div class="empty-cart-message" id="empty-cart-msg">
+                <i class="fa-solid fa-bag-shopping empty-icon"></i>
+                <p>Your shopping bag is currently empty.</p>
+                <a href="#collection" class="btn btn-secondary mt-15" id="start-shopping-btn">START SHOPPING</a>
+            </div>
+        </div>
+
+        <!-- Cart Footer -->
+        <div class="cart-footer hidden" id="cart-summary-footer">
+            <div class="promo-code-section">
+                <input type="text" id="promo-code-input" placeholder="Enter Promo Code (e.g. GOLDEN15)">
+                <button class="btn btn-secondary" id="apply-promo-btn">APPLY</button>
+            </div>
+            <div class="promo-feedback-msg" id="promo-msg"></div>
+
+            <div class="price-breakdown">
+                <div class="price-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">₹0</span>
+                </div>
+                <div class="price-row text-gold hidden" id="discount-row">
+                    <span>Promo Discount (15%)</span>
+                    <span id="cart-discount">-₹0</span>
+                </div>
+                <div class="price-row">
+                    <span>Shipping</span>
+                    <span class="text-gold">COMPLIMENTARY</span>
+                </div>
+                <hr class="gold-divider-sm">
+                <div class="price-row total-row">
+                    <span>Grand Total</span>
+                    <span id="cart-grand-total">₹0</span>
+                </div>
+            </div>
+            <button class="btn btn-primary w-100 btn-gold-shimmer checkout-trigger-btn" id="proceed-checkout-btn">PROCEED TO CHECKOUT</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal Dialog -->
+    <div class="modal-overlay" id="checkout-modal-overlay">
+        <div class="checkout-modal glass-card">
+            <button class="modal-close-btn" id="checkout-close-btn" aria-label="Close Checkout"><i class="fa-solid fa-xmark"></i></button>
+            <div class="checkout-grid">
+                
+                <!-- Checkout Form Area -->
+                <div class="checkout-form-column">
+                    <h3 class="checkout-title">Shipping & Payment Details</h3>
+                    <form id="checkout-billing-form" class="luxury-form mt-20">
+                        <h4>1. Delivery Information</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkout-name">Full Name</label>
+                                <input type="text" id="checkout-name" placeholder="E.g., Devika Nair" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkout-email">Email Address</label>
+                                <input type="email" id="checkout-email" placeholder="devika@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout-address">Shipping Address</label>
+                            <input type="text" id="checkout-address" placeholder="Apartment, Street Name, Landmark" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkout-city">City</label>
+                                <input type="text" id="checkout-city" placeholder="Mumbai" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkout-zip">PIN Code</label>
+                                <input type="text" id="checkout-zip" pattern="[0-9]{6}" placeholder="400001" required>
+                            </div>
+                        </div>
+
+                        <h4 class="mt-20">2. Secure Card Payment</h4>
+                        <div class="form-group">
+                            <label for="checkout-card-num">Card Number</label>
+                            <div class="input-icon-wrapper">
+                                <input type="text" id="checkout-card-num" placeholder="1234 5678 9101 1121" pattern="[0-9\s]{19}" maxlength="19" required>
+                                <i class="fa-solid fa-credit-card input-icon"></i>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkout-card-expiry">Expiry Date</label>
+                                <input type="text" id="checkout-card-expiry" placeholder="MM/YY" maxlength="5" pattern="(0[1-9]|1[0-2])\/[0-9]{2}" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkout-card-cvv">CVV</label>
+                                <input type="password" id="checkout-card-cvv" placeholder="123" maxlength="3" pattern="[0-9]{3}" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-gold-shimmer w-100 mt-20" id="submit-order-btn">PLACE SECURE ORDER</button>
+                    </form>
+                </div>
+
+                <!-- Order Summary Side Area -->
+                <div class="checkout-summary-column">
+                    <h3 class="checkout-title">Order Summary</h3>
+                    <div class="checkout-summary-items-list" id="checkout-summary-list">
+                        <!-- Dynamic Checkout Items go here -->
+                    </div>
+                    <hr class="gold-divider-sm">
+                    <div class="checkout-summary-totals">
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span id="summary-subtotal">₹0</span>
+                        </div>
+                        <div class="summary-row text-gold hidden" id="summary-discount-row">
+                            <span>Promo Discount</span>
+                            <span id="summary-discount">-₹0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping</span>
+                            <span class="text-gold">COMPLIMENTARY</span>
+                        </div>
+                        <hr class="gold-divider-sm">
+                        <div class="summary-row total-row">
+                            <span>Total Amount</span>
+                            <span id="summary-grand-total">₹0</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal Popup -->
+    <div class="modal-overlay" id="success-modal-overlay">
+        <div class="success-card glass-card text-center">
+            <!-- Confetti visual layers (styled inside CSS) -->
+            <div class="confetti-container" id="confetti-holder"></div>
+            
+            <div class="success-icon-wrapper">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>Order Placed Successfully</h2>
+            <p class="success-message">Thank you for selecting Neelraj Naturals. Your luxury skincare order has been secured and processed.</p>
+            <div class="order-details-box">
+                <span class="order-id-label">ORDER REFERENCE</span>
+                <span class="order-id-value" id="success-order-id">NR-89472-99</span>
+            </div>
+            <p class="success-sub">A confirmation email along with shipping tracking details has been dispatched to your address.</p>
+            <button class="btn btn-primary btn-gold-shimmer mt-25" id="success-close-btn">CONTINUE SHOPPING</button>
+        </div>
+    </div>
+
+    <!-- Luxury Footer -->
+    <footer class="main-footer">
+        <div class="footer-badges">
+            <div class="badge-item">
+                <i class="fa-solid fa-leaf"></i>
+                <span>100% ORGANIC & NATURAL</span>
+            </div>
+            <div class="badge-item">
+                <i class="fa-solid fa-ban"></i>
+                <span>NO CRUELTY / CRUELTY FREE</span>
+            </div>
+            <div class="badge-item">
+                <i class="fa-solid fa-flask"></i>
+                <span>DERMATOLOGICALLY TESTED</span>
+            </div>
+            <div class="badge-item">
+                <i class="fa-solid fa-heart"></i>
+                <span>MADE IN INDIA WITH LOVE</span>
+            </div>
+        </div>
+        
+        <div class="footer-container">
+            <div class="footer-column brand-info">
+                <a href="#" class="brand-logo">
+                    <span class="logo-main">NEELRAJ</span>
+                    <span class="logo-sub">NATURALS</span>
+                </a>
+                <p class="footer-desc mt-15">Providing clean, organic skincare essentials crafted to release your skin's natural radiant glow. The ultimate gold standard in organic luxury.</p>
+                <div class="social-icons mt-20">
+                    <a href="#" aria-label="Follow us on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Follow us on Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Follow us on Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column Links">
+                <h4>Quick Exploration</h4>
+                <ul class="footer-links">
+                    <li><a href="#collection">The Collection</a></li>
+                    <li><a href="#philosophy">Our Philosophy</a></li>
+                    <li><a href="#quiz">Skin Ritual Quiz</a></li>
+                    <li><a href="#reviews">Verified Reviews</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column newsletter">
+                <h4>Join the Elite Circle</h4>
+                <p>Subscribe to receive exclusive access to early product launches, beauty tips, and premium offers.</p>
+                <form class="newsletter-form mt-15" id="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+                <span class="newsletter-success hidden" id="newsletter-msg">Welcome to our inner circle. Check your inbox!</span>
+            </div>
+        </div>
+        
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Neelraj Naturals. All Rights Reserved. Crafted with Gold Standard Elegance.</p>
+        </div>
+    </footer>
+
+    <!-- App Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
